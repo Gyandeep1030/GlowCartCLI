@@ -1,0 +1,6 @@
+- [x] Update react-native-gesture-handler to latest version
+- [x] Run npm install to install updates
+- [ ] If build still fails, downgrade Kotlin version in android/build.gradle
+- [x] Clean Android SDK platform-tools inconsistent location
+- [x] Test the Android build again
+- [x] Manually start the Android emulator if needed
